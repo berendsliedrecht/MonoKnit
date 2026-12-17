@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Outlined ball of yarn with two knitting needles: thin black strokes on white, e-ink friendly. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:pivotX="54"
+        android:pivotY="54"
+        android:translateY="3">
+
+    <!-- needles, from the top of the ball out to their knobs -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,45 L35,29 M60,45 L69,29" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M31,26 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 M67,26 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0" />
+
+    <!-- ball -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"
+        android:pathData="M35,60 A17,17 0 1 1 69,60 A17,17 0 1 1 35,60 Z" />
+
+    <!-- wraps across the ball -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M40,48 Q55,55 63,73 M36,56 Q47,62 53,77 M50,43 Q63,50 69,62" />
+
+    <!-- loose tail -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M66,70 Q76,78 82,72" />
+    </group>
+</vector>
